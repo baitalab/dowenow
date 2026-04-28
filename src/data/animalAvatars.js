@@ -1,0 +1,36 @@
+export const ANIMAL_AVATARS = [
+  { id: 'otter', emoji: '🦦', label: 'Otter', colors: ['#8fc7ff', '#4d79ff'] },
+  { id: 'fox', emoji: '🦊', label: 'Fox', colors: ['#ffbe88', '#ff7a59'] },
+  { id: 'owl', emoji: '🦉', label: 'Owl', colors: ['#b9c6ff', '#5f6dd9'] },
+  { id: 'wolf', emoji: '🐺', label: 'Wolf', colors: ['#d4def5', '#7487ac'] },
+  { id: 'dolphin', emoji: '🐬', label: 'Dolphin', colors: ['#8be8ff', '#3987ff'] },
+  { id: 'rabbit', emoji: '🐰', label: 'Rabbit', colors: ['#ffd5f3', '#ff91c6'] },
+  { id: 'cat', emoji: '🐱', label: 'Cat', colors: ['#ffd8b8', '#f08d49'] },
+  { id: 'dog', emoji: '🐶', label: 'Dog', colors: ['#ffe0a3', '#f5a623'] },
+  { id: 'panda', emoji: '🐼', label: 'Panda', colors: ['#f0f4ff', '#7d8ba8'] },
+  { id: 'tiger', emoji: '🐯', label: 'Tiger', colors: ['#ffca80', '#ff7a00'] },
+  { id: 'bear', emoji: '🐻', label: 'Bear', colors: ['#e7c7a4', '#8a5a3c'] },
+  { id: 'deer', emoji: '🦌', label: 'Deer', colors: ['#f1dbc3', '#bb8f67'] },
+  { id: 'whale', emoji: '🐋', label: 'Whale', colors: ['#9ec6ff', '#3457d5'] },
+  { id: 'koala', emoji: '🐨', label: 'Koala', colors: ['#e1e8f5', '#8795b3'] },
+  { id: 'penguin', emoji: '🐧', label: 'Penguin', colors: ['#dce7ff', '#4d6fd9'] },
+  { id: 'red-panda', emoji: '🦝', label: 'Raccoon', colors: ['#ffd3ad', '#c96f39'] },
+  { id: 'capybara', emoji: '🦫', label: 'Capybara', colors: ['#f2d4aa', '#b57f4f'] },
+  { id: 'seal', emoji: '🦭', label: 'Seal', colors: ['#e0f5ff', '#65a6d9'] },
+  { id: 'parrot', emoji: '🦜', label: 'Parrot', colors: ['#aef7c9', '#32c271'] },
+  { id: 'horse', emoji: '🐴', label: 'Horse', colors: ['#efd0b0', '#a66a44'] },
+  { id: 'frog', emoji: '🐸', label: 'Frog', colors: ['#bff7a6', '#3dbb4d'] },
+  { id: 'hamster', emoji: '🐹', label: 'Hamster', colors: ['#ffd9a3', '#ff9f4a'] },
+  { id: 'eagle', emoji: '🦅', label: 'Eagle', colors: ['#f0e0b8', '#8d6c32'] },
+  { id: 'duck', emoji: '🦆', label: 'Duck', colors: ['#ffe89d', '#ffb703'] },
+  { id: 'swan', emoji: '🦢', label: 'Swan', colors: ['#f7faff', '#8ea7d6'] },
+  { id: 'octopus', emoji: '🐙', label: 'Octopus', colors: ['#ffbddb', '#ff5da2'] },
+  { id: 'bee', emoji: '🐝', label: 'Bee', colors: ['#ffe27d', '#ffb200'] },
+  { id: 'butterfly', emoji: '🦋', label: 'Butterfly', colors: ['#c7c1ff', '#6f64ff'] },
+  { id: 'orca', emoji: '🐋', label: 'Orca', colors: ['#d9ebff', '#233b66'] },
+  { id: 'hedgehog', emoji: '🦔', label: 'Hedgehog', colors: ['#f4d7b7', '#9f6c43'] },
+];
+
+export function getAnimalAvatarById(id) {
+  return ANIMAL_AVATARS.find((item) => item.id === id) || null;
+}
